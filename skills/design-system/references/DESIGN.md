@@ -36,43 +36,43 @@ typography:
     fontSize: 40px
     fontWeight: 720
     lineHeight: 1.05
-    letterSpacing: 0
+    letterSpacing: 0px
   h1:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 32px
     fontWeight: 700
     lineHeight: 1.15
-    letterSpacing: 0
+    letterSpacing: 0px
   h2:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 24px
     fontWeight: 680
     lineHeight: 1.2
-    letterSpacing: 0
+    letterSpacing: 0px
   h3:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 18px
     fontWeight: 650
     lineHeight: 1.25
-    letterSpacing: 0
+    letterSpacing: 0px
   body:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 15px
     fontWeight: 400
     lineHeight: 1.55
-    letterSpacing: 0
+    letterSpacing: 0px
   label:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 13px
     fontWeight: 650
     lineHeight: 1.3
-    letterSpacing: 0
+    letterSpacing: 0px
   mono:
     fontFamily: JetBrains Mono, SFMono-Regular, Consolas, monospace
     fontSize: 13px
     fontWeight: 500
     lineHeight: 1.5
-    letterSpacing: 0
+    letterSpacing: 0px
 rounded:
   xs: 4px
   sm: 6px

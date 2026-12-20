@@ -21,31 +21,31 @@ typography:
     fontSize: 64px
     fontWeight: 780
     lineHeight: 0.98
-    letterSpacing: 0
+    letterSpacing: 0px
   h1:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 44px
     fontWeight: 760
     lineHeight: 1.03
-    letterSpacing: 0
+    letterSpacing: 0px
   h2:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 30px
     fontWeight: 760
     lineHeight: 1.08
-    letterSpacing: 0
+    letterSpacing: 0px
   body:
     fontFamily: Inter, ui-sans-serif, system-ui, sans-serif
     fontSize: 16px
     fontWeight: 400
     lineHeight: 1.6
-    letterSpacing: 0
+    letterSpacing: 0px
   mono:
     fontFamily: JetBrains Mono, SFMono-Regular, Consolas, monospace
     fontSize: 13px
     fontWeight: 500
     lineHeight: 1.5
-    letterSpacing: 0
+    letterSpacing: 0px
 rounded:
   control: 6px
   panel: 8px
