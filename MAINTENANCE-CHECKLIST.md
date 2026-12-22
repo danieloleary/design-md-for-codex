@@ -74,4 +74,4 @@ If `$skill-installer`, skill discovery, skill front matter, or Codex restart beh
 - Add a Mac/Linux smoke-test note if the install path differs.
 - Add a short demo video or GIF once the workflow is stable enough to record cleanly.
 - Collect real `DESIGN.md` examples from friends and builders.
-- Submit to skill directories only after the install path has stayed green for a few daily checks.
+- Submit to skill directories only after the install path has stayed green across several drift checks.

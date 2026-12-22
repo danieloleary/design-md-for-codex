@@ -4,9 +4,9 @@ Made by Dan O'Leary for friends, builders, and people tired of generic AI UI.
 
 Proof that the showcase points at a real skill.
 
-## Daily CI Check
+## CI Check
 
-GitHub Actions runs this every day and on each push:
+GitHub Actions runs this on pushes to `main` and pull requests into `main`. Run it locally between changes:
 
 ```powershell
 .\qa\ci-check.ps1

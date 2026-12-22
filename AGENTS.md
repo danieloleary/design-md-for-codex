@@ -103,7 +103,7 @@ python .\qa\generate-demo-video.py
 - `LAUNCH.md`: copy, launch packet, and channel posts.
 - `LAUNCH-TRACKER.md`: release status, channels, replies, metrics.
 - `SHARE.md`: where to share and what to ask by channel.
-- `MAINTAINING.md`: daily drift checks.
+- `MAINTAINING.md`: drift checks.
 - `MAINTENANCE-CHECKLIST.md`: weekly/monthly upkeep.
 - `TROUBLESHOOTING.md`: cold-user install and validation help.
 - `FAQ.md`: short public answers.
