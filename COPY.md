@@ -79,5 +79,5 @@ Credit:
 - Write it once. Let every UI pass start there.
 - The bundled `DESIGN.md` is a starter, not a law.
 - Replace it with your taste.
-- Codex moves fast. This repo checks itself every day.
+- Codex moves fast. This repo checks changes to main and supports on-demand drift checks.
 - Codex is better when it acts like it has been paying attention.

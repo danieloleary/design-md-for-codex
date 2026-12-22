@@ -5,8 +5,8 @@ on:
     branches:
       - main
   pull_request:
-  schedule:
-    - cron: "17 13 * * *"
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:

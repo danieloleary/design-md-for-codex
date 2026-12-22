@@ -114,7 +114,7 @@ Screenshots and metrics are written to `output/browser-qa/`.
 
 ## Staying Current
 
-Codex moves fast. This repo checks itself every day:
+Codex moves fast. This repo checks changes to `main` and supports on-demand drift checks:
 
 ```powershell
 .\qa\ci-check.ps1
