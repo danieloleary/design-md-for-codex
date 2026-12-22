@@ -2,13 +2,13 @@
 
 Made by Dan O'Leary for friends, builders, and people tired of generic AI UI.
 
-Codex moves fast. This repo stays useful by checking the public skill, the docs, and the design files every day.
+Codex moves fast. This repo stays useful by checking the public skill, the docs, and the design files as changes land.
 
 For the short maintainer checklist, see `MAINTENANCE-CHECKLIST.md`.
 
-## Daily Drift Check
+## Drift Check
 
-`.github/workflows/stay-current.yml` runs every day and on every push. It checks that:
+`.github/workflows/stay-current.yml` runs on pushes to `main` and pull requests into `main`. To check public drift between changes, run `./qa/ci-check.ps1` locally or use the manual workflow on `main`. The workflow checks that:
 
 - The public install prompt still points at a real skill folder.
 - The GitHub Pages showcase and important public files return `200`.
@@ -17,7 +17,7 @@ For the short maintainer checklist, see `MAINTENANCE-CHECKLIST.md`.
 - The page avoids common encoding artifacts.
 - Required skill, example, and QA files are present.
 
-If the daily job fails, treat it as signal. The usual fixes:
+If the drift check fails, treat it as signal. The usual fixes:
 
 - Update the install wording if Codex changes skill-installer phrasing.
 - Update `skills/design-system/SKILL.md` if Codex skill conventions change.

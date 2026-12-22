@@ -206,7 +206,7 @@ The repo includes:
 - a starter DESIGN.md
 - React and Next examples
 - before/after proof
-- a smoke test and daily checks
+- a smoke test and drift checks
 
 Repo:
 https://github.com/danieloleary/design-md-for-codex
@@ -315,7 +315,7 @@ This launch pass includes:
 - Next app-router example
 - before/after proof fixture
 - demo video
-- smoke test, visual QA, and daily drift checks
+- smoke test, visual QA, and drift checks
 
 Install:
 
