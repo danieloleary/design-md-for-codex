@@ -110,3 +110,4 @@ jobs:
           path: output/browser-qa
           if-no-files-found: ignore
           retention-days: 14
+# Quiet push proof for December 22, 2026.
